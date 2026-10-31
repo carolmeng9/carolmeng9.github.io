@@ -16,20 +16,45 @@ npm run deploy
 
 ## Adding content
 
+### New experience
+
+Edit `src/data/experience.js` and add an object:
+
+```js
+{
+  id: 'my-role',
+  title: 'Role Title, Organization',
+  description: 'Short description (under ~30 words).',
+  date: 'Jan 2025 - Apr 2025',
+  media: '/images/projects/my-role.gif',  // image or GIF
+  href: 'https://...',  // optional link
+},
+```
+
 ### New project
 
 Edit `src/data/projects.js` and add an object:
 
 ```js
 {
-  id: 'my-project',           // unique slug
+  id: 'my-project',
   title: 'Project Title',
   description: 'Short description (under ~30 words).',
-  date: 'Jan 2025 – Apr 2025',
-  image: '/images/my-project.jpg',  // put image in public/images/
-  href: 'https://github.com/...',   // optional link
+  date: 'Jan 2025 - Apr 2025',
+  media: '/images/projects/my-project.png',  // image or GIF (.jpg, .png, .gif, .webp, .svg)
+  href: 'https://github.com/...',  // optional link
+  featured: true,  // true = main Projects section; false = Other Projects
 },
 ```
+
+### Project media (images & GIFs)
+
+Put files in `public/images/projects/` and set the `media` path on each entry, e.g.:
+
+- `/images/projects/dcsil.gif` → `public/images/projects/dcsil.gif`
+- `/images/projects/art-relighting.png` → `public/images/projects/art-relighting.png`
+
+GIFs and still images both use the same `media` field. If a file is missing, a placeholder is shown automatically.
 
 ### New blog post
 
@@ -61,7 +86,7 @@ Place assets in `public/images/` (e.g. `public/images/photo.jpg` → use `/image
 src/
   components/     Reusable UI (Header, Hero, ProjectCard, …)
   content/posts/  Blog posts as Markdown
-  data/           site.js, projects.js, posts loader
+  data/           site.js, experience.js, projects.js, posts loader
   pages/          Home, Blog, BlogPost
 public/images/    Static assets
 ```

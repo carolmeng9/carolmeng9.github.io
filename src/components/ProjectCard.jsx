@@ -1,4 +1,15 @@
+import { useState } from 'react';
+
+const PLACEHOLDER = '/images/project-placeholder.svg';
+
+/**
+ * Renders a project or experience card.
+ * media: image or GIF path — both work via <img> (e.g. .png, .jpg, .gif, .webp, .svg)
+ */
 export default function ProjectCard({ project }) {
+  const mediaSrc = project.media ?? project.image ?? PLACEHOLDER;
+  const [src, setSrc] = useState(mediaSrc);
+
   const title = project.href ? (
     <a href={project.href} target="_blank" rel="noopener noreferrer">
       {project.title}
@@ -10,7 +21,12 @@ export default function ProjectCard({ project }) {
   return (
     <li className="project-card">
       <div className="project-thumb">
-        <img src={project.image} alt="" />
+        <img
+          src={src}
+          alt=""
+          loading="lazy"
+          onError={() => setSrc(PLACEHOLDER)}
+        />
       </div>
       <div className="project-card-body">
         <h3>{title}</h3>

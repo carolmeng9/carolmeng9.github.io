@@ -48,7 +48,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Side decorations – top-anchored, scroll with page; replace with your own SVG */
+/* Side decorations - top-anchored, scroll with page; replace with your own SVG */
 .side-deco {
   position: absolute;
   width: 300px;
@@ -410,6 +410,40 @@ main {
 .page-title {
   margin-bottom: 1.5rem;
   color: var(--navy);
+}
+
+.header-nav {
+  background: rgba(255, 255, 255, 0.35);
+  padding: 0.65rem 0;
+}
+
+.nav-links a.active {
+  color: var(--teal);
+  font-weight: 600;
+}
+
+.essay-kicker {
+  margin: 0 0 0.35rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.bibliography {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bibliography li {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+  text-indent: -1.5rem;
+}
+
+.source-role {
+  font-weight: 600;
 }
 
 @media (min-width: 640px) {
