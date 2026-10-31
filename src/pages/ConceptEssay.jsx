@@ -6,7 +6,9 @@ export default function ConceptEssay() {
       <article className="prose">
         <p className="essay-kicker">{conceptEssay.kicker}</p>
         <h1 className="page-title">{conceptEssay.title}</h1>
-        <p>{conceptEssay.paragraph}</p>
+        {conceptEssay.paragraphs.map((paragraph, index) => (
+          <p key={index}>{paragraph}</p>
+        ))}
 
         <h2>Preliminary structure</h2>
         <ul>
