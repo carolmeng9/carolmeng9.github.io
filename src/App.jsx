@@ -13,6 +13,7 @@ export default function App() {
         <Route path="blog" element={<Blog />} />
         <Route path="blog/:slug" element={<BlogPost />} />
         <Route path="following-a-concept" element={<ConceptEssay />} />
+        <Route path="following-a-concept/:slug" element={<ConceptEssay />} />
       </Route>
     </Routes>
   );
