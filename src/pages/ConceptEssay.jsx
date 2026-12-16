@@ -1,6 +1,9 @@
 import { useEffect } from 'react';
+import ReactMarkdown from 'react-markdown';
 import { Link, Navigate, NavLink, useParams } from 'react-router-dom';
 import { conceptEssay, sectionPath } from '../data/conceptEssay';
+
+const inlineComponents = { p: ({ children }) => children };
 
 export default function ConceptEssay() {
   const { slug } = useParams();
@@ -45,11 +48,21 @@ export default function ConceptEssay() {
         <h1 className="page-title">{section.title}</h1>
         {section.paragraphs.length > 0 ? (
           section.paragraphs.map((paragraph, paragraphIndex) => (
-            <p key={paragraphIndex}>{paragraph}</p>
+            <ReactMarkdown key={paragraphIndex}>{paragraph}</ReactMarkdown>
           ))
         ) : (
           <p className="essay-placeholder">Write this section here.</p>
         )}
+
+        {section.footnotes?.length > 0 ? (
+          <ol className="footnotes" aria-label="Footnotes">
+            {section.footnotes.map((footnote, footnoteIndex) => (
+              <li key={footnoteIndex}>
+                <ReactMarkdown components={inlineComponents}>{footnote}</ReactMarkdown>
+              </li>
+            ))}
+          </ol>
+        ) : null}
 
         {section.terms?.length > 0 ? (
           <section aria-labelledby="terminology-heading">

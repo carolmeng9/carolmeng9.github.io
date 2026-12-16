@@ -485,6 +485,29 @@ main {
   padding: 0;
 }
 
+.prose .footnotes {
+  list-style: none;
+  counter-reset: footnote;
+  margin: 1.5rem 0 1.25rem;
+  padding: 0.9rem 0 0;
+  border-top: 1px solid var(--border);
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.footnotes li {
+  counter-increment: footnote;
+  padding-left: 2rem;
+  text-indent: -2rem;
+}
+
+.footnotes li::before {
+  content: '(' counter(footnote) ') ';
+  display: inline-block;
+  width: 2rem;
+  text-indent: 0;
+}
+
 .essay-bibliography {
   font-size: 0.85rem;
 }
