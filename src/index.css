@@ -491,8 +491,34 @@ main {
   text-indent: -1.5rem;
 }
 
-.source-role {
+.terminology {
+  width: 100%;
+  margin-bottom: 1.25rem;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.terminology th,
+.terminology td {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.terminology thead th {
+  background: var(--teal-subtle);
+}
+
+.terminology tbody th {
+  width: 30%;
   font-weight: 600;
+}
+
+.source-note {
+  margin: 0.35rem 0 0;
+  text-indent: 0;
+  color: var(--text-muted);
+  font-size: 0.95em;
 }
 
 @media (min-width: 640px) {

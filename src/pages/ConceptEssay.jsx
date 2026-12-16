@@ -51,25 +51,27 @@ export default function ConceptEssay() {
           <p className="essay-placeholder">Write this section here.</p>
         )}
 
-        <h2>Bibliography</h2>
-        {section.sources.length > 0 ? (
-          <ol className="bibliography">
-            {section.sources.map((source) => (
-              <li key={source.role}>
-                <span className="source-role">{source.role}.</span>{' '}
-                {source.href ? (
-                  <a href={source.href} target="_blank" rel="noopener noreferrer">
-                    {source.citation}
-                  </a>
-                ) : (
-                  source.citation
-                )}
-              </li>
-            ))}
-          </ol>
-        ) : (
-          <p className="essay-placeholder">Add sources for this section here.</p>
-        )}
+        {section.terms?.length > 0 ? (
+          <section aria-labelledby="terminology-heading">
+            <h2 id="terminology-heading">Terminology</h2>
+            <table className="terminology">
+              <thead>
+                <tr>
+                  <th scope="col">Term</th>
+                  <th scope="col">Definition</th>
+                </tr>
+              </thead>
+              <tbody>
+                {section.terms.map((item) => (
+                  <tr key={item.term}>
+                    <th scope="row">{item.term}</th>
+                    <td>{item.definition}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </section>
+        ) : null}
 
         <nav className="essay-pager" aria-label="Section pages">
           {previous ? (
@@ -83,6 +85,28 @@ export default function ConceptEssay() {
             <span />
           )}
         </nav>
+
+        <section className="essay-bibliography" aria-labelledby="bibliography-heading">
+          <h2 id="bibliography-heading">Bibliography</h2>
+          {section.sources.length > 0 ? (
+            <ol className="bibliography">
+              {section.sources.map((source) => (
+                <li key={source.citation}>
+                  {source.href ? (
+                    <a href={source.href} target="_blank" rel="noopener noreferrer">
+                      {source.citation}
+                    </a>
+                  ) : (
+                    source.citation
+                  )}
+                  {source.note ? <p className="source-note">{source.note}</p> : null}
+                </li>
+              ))}
+            </ol>
+          ) : (
+            <p className="essay-placeholder">Add sources for this section here.</p>
+          )}
+        </section>
       </article>
     </div>
   );
