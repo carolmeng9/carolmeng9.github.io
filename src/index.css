@@ -485,7 +485,11 @@ main {
   padding: 0;
 }
 
-.bibliography li {
+.essay-bibliography {
+  font-size: 0.85rem;
+}
+
+.bibliography > li {
   margin-bottom: 1rem;
   padding-left: 1.5rem;
   text-indent: -1.5rem;
@@ -514,11 +518,12 @@ main {
   font-weight: 600;
 }
 
-.source-note {
+.source-annotation {
   margin: 0.35rem 0 0;
+  padding-left: 1.25rem;
+  list-style: disc;
   text-indent: 0;
   color: var(--text-muted);
-  font-size: 0.95em;
 }
 
 @media (min-width: 640px) {
