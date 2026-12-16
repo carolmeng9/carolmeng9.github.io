@@ -19,7 +19,7 @@ export const conceptEssay = {
 
 `Its intellectual problem is that it tries to cram a mental state (Endsley 1995), process (Smith & Hancock 1995), and property of whole systems (Stanton et al. 2006) into one concept. It's also not clear what 'the situation' is, or what 'awareness' looks like for a person versus a robot versus a team. So the dialectical trajectory this essay is following is: where does SA actually live and how has it evolved over time?"`,
 
-`Scope:`,
+`**Scope:**`,
 
 `The scope of this essay starts at Endsley (1995), where situation awareness became a formal theory, building on her 1987-88 SAGAT work that first made it measurable. It ends at Laine et al. (2024), where an AI model itself becomes the agent whose awareness is judged. Earlier work, like Spick (1988), and the SAGAT papers, appears only as background.`,
 
@@ -135,14 +135,16 @@ Keeping SA separate made it measurable. Her SAGAT method [2] freezes a simulatio
       paragraphs: [
         `Critics argued that putting SA inside the head misses how awareness actually works. Each critique goes after a different part of Endsley's model.
 
-Flach [1]: what SA explains
+**Flach [1]: what SA explains**
+
 Flach accepts SA as a description of something real but rejects it as a cause. 
 
 Calling loss of SA the leading cause of human error in aviation mishaps, he argues, 'might be criticized as circular reasoning: How does one know that SA was lost? Because the human responded inappropriately. Why did the human respond inappropriately? Because SA was lost' (pp. 150–151). The trouble starts "when SA is considered to be an object within the cognitive agent," because then "SA is presented as the cause of itself" (p. 149). He even asks whether the term just illustrates "the tendency of applied cognitive psychology to coin new terminology in the face of ill-understood issues" (Sarter & Woods, 1991, p. 45, as cited in [1], p. 151). (1)
+
 His answer is that SA still has value, just not as an explanation. As a cause, it "does not lead to testable hypotheses but only to circular arguments. As scientists, we cannot afford to be seduced by this simple, intuitive, easy-to-understand wrong answer" (p. 155). As a description, it points to the tight coupling between perception, decision and action, and it "encourages a deep appreciation for the rich interactions between human and environment" (p. 155). Flach wants researchers to study how the design of a system shapes that coupling, because "SA is not an answer but a real and important question" (p. 155).
 `,
 
-`Smith & Hancock: where SA happens.
+`**Smith & Hancock: where SA happens.**
 
 Smith and Hancock [2] write, 'We propose that SA be defined as adaptive, externally directed consciousness' (p. 138). They don't set themselves up as opponents of Endsley: "Lest we be viewed as mere critics, we are the first to acknowledge that our definition of SA draws heavily on previous work, especially Endsley's" (p. 145). Their target is her early formulation, which "equates SA directly with 'an important component of…performance'" and calls it "the pilot's internal model of the world around him at any point in time" (p. 145, quoting Endsley, 1988, p. 97). Tying SA to an internal model, they warn, risks letting it "degenerate rapidly into 'whatever is inside your (skilled) head.'" They also find the model internally inconsistent. The three levels "sound very similar to three stages of information processing," so "it is inconsistent to define SA in terms of three levels of processing while equating it with momentary knowledge" (p. 145).
 
@@ -203,17 +205,21 @@ Neither side won. The exchange left a working settlement: SA has a part in the h
     },
     {
       slug: 'new-thesis',
-      title: 'New Thesis',
+      title: 'What Became of the Concept',
       paragraphs: [
         `That settlement matters once robots become agents in the system rather than displays. If awareness is shared across a team, the robot's share has to be readable by the humans in it, and since awareness can't be inspected level by level, the robot has to show it through how it moves and when it asks for help. 
-Robotics has started building for this. Dragan, Lee and Srinivasa [1] show that a robot can move legibly, so people guess its goal early and can comprehend and anticipate its intent. Chen and colleagues (2018) map Endsley's three levels onto what an autonomous agent should reveal: its current state, its reasoning, and its projections, including how uncertain it is. Ren and colleagues [2] give a language-model planner statistically calibrated uncertainty, so it asks a human for help when it doesn't know.
 
-Learned robots make this harder. Their control policies are learned from data rather than programmed by hand: RT-2 [3], for example, is trained on web and robot data together and turns camera images and language instructions straight into actions. Its "comprehension" comes from web-scale training, not hand-built rules, and in that respect it resembles a human operator. Its internals aren't readable by default, much as an EEG doesn't show what a pilot understands. So for humans and learned machines alike, SA has mostly been inferred from behavior.
+        - Dragan, Lee and Srinivasa [1] show that a robot can move legibly, so people guess its goal early and can comprehend and anticipate its intent. 
+        - Chen and colleagues (2018) map Endsley's three levels onto what an autonomous agent should reveal: its current state, its reasoning, and its projections, including how uncertain it is. 
+        - Ren and colleagues [2] give a language-model planner statistically calibrated uncertainty, so it asks a human for help when it doesn't know.
+
+Learned robots make this harder. Their control policies are learned from data rather than programmed by hand: RT-2 [3], for example, is trained on web and robot data together and turns camera images and language instructions straight into actions. In this way, its "comprehension" is resembles that of a human operator. While its internals like model weights can be inspected and replicated, it isn't readable by default, much as an EEG doesn't show what a pilot understands. So for humans and learned machines alike, SA has mostly been inferred from behavior.
 
 The cycle has now started again. Laine and colleagues [5] use situational awareness for "a model's knowledge of itself and its circumstances," and they measure it through behavioral tests, much as SAGAT measures SA through operators' answers.
 
-But machines differ from humans in one way: they can be opened. Li and colleagues [4] edited a game model's internal picture of the board, and its predicted legal moves changed to match. My new thesis is that SA has a part in the head and a part in the system, and both have mostly been inferred from what agents do and say. 
-For learned machines, interpretability adds a second route: we can begin to test awareness by intervening on it, not just asking about it.`
+However unlike humans, machines can be opened, their internals can be fully replicated. Li and colleagues [4] edited a game model's internal picture of the board, and its predicted legal moves changed to match. 
+
+**My new thesis is that SA has a part in the head and a part in the system, and both have mostly been inferred from what agents do and say. For learned machines, interpretability adds a second route: we can begin to test awareness by intervening on it, not just asking about it.**`
       ],
       sources: [
         {
