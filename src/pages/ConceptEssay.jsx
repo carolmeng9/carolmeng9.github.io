@@ -86,9 +86,9 @@ export default function ConceptEssay() {
           )}
         </nav>
 
-        <section className="essay-bibliography" aria-labelledby="bibliography-heading">
-          <h2 id="bibliography-heading">Annotated bibliography</h2>
-          {section.sources.length > 0 ? (
+        {section.sources?.length > 0 ? (
+          <section className="essay-bibliography" aria-labelledby="bibliography-heading">
+            <h2 id="bibliography-heading">Annotated bibliography</h2>
             <ol className="bibliography">
               {section.sources.map((source) => (
                 <li key={source.citation}>
@@ -107,10 +107,8 @@ export default function ConceptEssay() {
                 </li>
               ))}
             </ol>
-          ) : (
-            <p className="essay-placeholder">Add sources for this section here.</p>
-          )}
-        </section>
+          </section>
+        ) : null}
       </article>
     </div>
   );

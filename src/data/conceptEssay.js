@@ -1,6 +1,6 @@
 /**
  * Following a Concept web essay.
- * Five sections, in order. Each has paragraphs and its own bibliography.
+ * Five sections, in order. Each has paragraphs and, optionally, its own bibliography (sources).
  * A source is { citation, annotation, href? }. annotation is the annotated-bibliography note, shown as a bullet under the citation.
  * A section may also have terms: [{ term, definition }], shown as a two-column table after its paragraphs.
  * The introduction keeps the current draft. Fill the other sections in here.
@@ -70,12 +70,54 @@ information processing are things I have worked on in my own research before.`,
     {
       slug: 'thesis',
       title: 'Thesis',
-      paragraphs: [`SA started as an informal term in aviation and military settings, where it described a pilot's sense of what was happening around them. Endsley (1995) turned it into a formal model with three levels: perceiving elements in the environment, comprehending what they mean, and projecting what they will do next. In her model, SA is a state of knowledge inside one operator, separate from the decisions and actions it feeds into. That made SA something you could define, measure, and design for, and it became the standard version of the concept.`],
+      paragraphs: [
+        `Situational awareness began as an informal term in aviation and military settings. 
+Mica Endsley introduced SA with its measure (1987-88), built the theory (1995), tested it on incident data (1996), and clarified it against later critiques (2000). She traces the earliest discussions to "the pilot community, going back as far as World War I" (Endsley, 2000), and Spick's The Ace Factor (1988) shows how central the idea was to air combat. 
+
+“In the flight environment, the safe operation of the aircraft in a manner consistent with the pilot's goals is highly dependent on a current assessment of the changing situation, including details of the aircraft's operational parameters, external conditions, navigational information, other aircraft, and hostile factors. Without this awareness (which needs to be both accurate and complete), the aircrew will be unable to effectively perform their functions. Indeed, as will be discussed further, even small lapses in SA can have catastrophic repercussions.”
+
+In 1995, Endsley turned it into a formal model: SA is "the perception of the elements in the environment within a volume of time and space, the comprehension of their meaning, and the projection of their status in the near future" (Endsley 1995). 
+
+Endsley (1995) formalized SA as three levels:
+**Level 1: Perception**
+- noticing the relevant elements & their status
+- analogous to seeing the words in a book
+- accounts for 76% of pilot SA errors (Jones & Endsley 1996)
+**Level 2: Comprehension**
+- understanding the elements together and judging their relevance for your goals
+- analogous to reading comprehension
+- accounts for 20% of pilot SA errors (Jones & Endsley 1996)
+**Level 3: Projection**
+- using that understanding to predict what the elements will do soon
+- analogous to guessing what happens in the next chapter
+- accounts for 3.4% of pilot SA errors (Jones & Endsley 1996)
+
+In her 1995 model of the overall decision making process model (Figure 1), SA feeds into decision-making, which feeds into action, and the three are drawn as separate stages. Endsley deliberately separated situational awareness and decision making, as it is entirely possible to have perfect SA, yet make an incorrect decision. (Endsley, 2000)
+
+In a separate study of aircraft accidents, 26.6% of the human-error accidents involved poor decisions made with adequate SA (Endsley, 1995b, as cited in Endsley, 2000).
+Keeping SA separate made it measurable. Her SAGAT method (Endsley, 1988) freezes a simulation, blanks the displays, and checks the operator's answers against what was actually happening. That measurability is what made Endsley's model the standard.
+`
+      ],
       sources: [
         {
-          citation:
-            'Endsley, Mica. (1995). Toward a Theory of Situation Awareness in Dynamic Systems. Human Factors: The Journal of the Human Factors and Ergonomics Society. 37. 32-64. 10.1518/001872095779049543.',
-          annotation: '',
+          citation: "Spick, M. (1988). The ace factor: Air combat and the role of situational awareness. Annapolis, MD: Naval Institute Press.",
+          annotation: "pre-theory origin in aviation, used with Endsley 2000 for where the term came from.",
+        },
+        {
+          citation: "Endsley, Mica R.. “Situation awareness global assessment technique (SAGAT).” Proceedings of the IEEE 1988 National Aerospace and Electronics Conference (1988): 789-795 vol.3. https://ieeexplore.ieee.org/document/195097",
+          annotation: "introduces SAGAT, the measure the 1995 theory grows out of",
+        },
+        {
+          citation: "Endsley, M. R. (1995). Toward a Theory of Situation Awareness in Dynamic Systems. Human Factors: The Journal of the Human Factors and Ergonomics Society, 37(1), 32-64. https://doi.org/10.1518/001872095779049543",
+          annotation: "the anchor text that formalizes the SA model and the decision making process model",
+        },
+        {
+          citation: "Jones, Debra & Endsley, Mica. (1996). Sources of situation awareness errors in aviation. Aviation, space, and environmental medicine. 67. 507-12. https://pubmed.ncbi.nlm.nih.gov/8827130/",
+          annotation: "tests the model on incident reports",
+        },
+        {
+          citation: "Endsley, Mica R.. “Theoretical Underpinnings of Situation Awareness, A Critical Review.” (2000). https://www.researchgate.net/publication/230745477_Theoretical_underpinnings_of_situation_awareness_A_critical_review",
+          annotation: "clarifies and extends the 1995 model, source for SA's origins alongside Spick.",
         },
       ],
     },
@@ -92,11 +134,6 @@ information processing are things I have worked on in my own research before.`,
         {
           citation:
             'Smith, Kip & Hancock, Peter. (1995). Situation Awareness Is Adaptive, Externally Directed Consciousness. Human Factors: The Journal of the Human Factors and Ergonomics Society. 37. 137-148. 10.1518/001872095779049444.',
-          annotation: '',
-        },
-        {
-          citation:
-            'Suchman, Lucy. (1987). Chapter 3: Plans. From Plans and Situated Actions.',
           annotation: '',
         },
       ],
