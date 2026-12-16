@@ -168,60 +168,73 @@ SA is therefore not a store of knowledge but an ongoing relationship. It "is a d
     {
       slug: 'synthesis',
       title: 'Synthesis',
-      paragraphs: ['Later work spread awareness across whole systems. Drury, Scholtz and Yanco (2003) brought robots into it, defining awareness in human-robot interaction as running in both directions, between humans and robots, but not in the same way for each. Stanton et al. (2006) described distributed SA "as a dynamic and collaborative process binding agents together on tasks on a moment-by-moment basis," where each agent holds different but compatible awareness. In 2015, Endsley defended her model against these critiques and Stanton, Salmon and Walker answered back. Twenty years on, the two sides still disagree about where SA lives.'],
+      paragraphs: [
+        `The critics moved the standard for SA out of the head, and the next decade of research followed them. Two lines of work took up the question of where SA lives: human-robot interaction and systems ergonomics.
+
+Drury, Scholtz and Yanco (2003) came at it from human-robot interaction. Studying robot teams in the AAAI-2002 Robot Rescue Competition, they traced critical incidents to gaps in awareness. At the rescue competition, most of the critical incidents (e.g., damage done by robots to the test arena) were directly attributable to lack of one or more kinds of HRI awareness. Because awareness between humans and robots runs differently in each direction, they called it "non-symmetrical." In the simplest case, it is "the understanding that the human has of the location, activities, status, and surroundings of the robot; and the knowledge that the robot has of the human's commands necessary to direct its activities and the constraints under which it must operate." They then split awareness into five types: human-robot, robot-human, human-human, robot-robot, and the humans' overall mission awareness. Awareness was no longer one person's mental state. It was a set of relations between agents who know different things, and a robot could be one of those agents.
+
+Stanton and colleagues (2006) took this to the whole system. Drawing on the distributed-cognition tradition (Hutchins, 1995), they propose that "agents within a system each hold their own situation awareness, which may be very different from (although compatible with) that of other agents," making SA "a dynamic and collaborative process binding agents together on tasks on a moment-by-moment basis" (p. 1288). Their agents include machines. "SA is held by human and non-human agents," since technological artefacts have some SA, "at least in the sense that they are holders of contextually relevant information" (p. 1290). Information can sit in a gas analyser, a display or a radio call rather than in anyone's head, and the system as a whole is what's aware.
+
+Endsley (2015) answered twenty years of criticism directly. She argued that the three levels "represent ascending levels of SA, not linear stages" (p. 8): someone who understands the situation has better SA than someone who can only read the data, but the levels need not happen in sequence. Because her 1995 model stresses how much context shapes decisions, she said, "it is not strictly an 'in the head' model, divorced from the situations and contexts in which people find themselves" (p. 16).
+
+Stanton, Salmon and Walker (2015) argued that it is 'easy for the research community to fall into the fallacy of the linear flow of the Endsley model based on the original paper,' and that the real issue is 'the ability of the three-level model to cope with' its subtleties. Their experiment showed that distributed teams planned a mission using voice only, voice and video, voice and data, or all three, and were tested with SAGAT. Against their hypothesis, SAGAT scores got worse as the media got richer, because "the artefacts in the system hold the information." People let the shared workspace remember for them, so the SA "held 'in-the-heads' of participants, as scored by the SAGAT approach," looked poor even though the system worked. Taken at face value, the scores would have recommended the poorest medium. Their alternative is to stop analyzing the person and "look instead at the interactions or transactions that take place between actors." This also sidesteps the problem that we can never fully know what is going on in people's minds. They called distributed SA "a new paradigm," noted that "paradigm owners tend to resist change," and ended by asking readers to "decide for themselves."
+
+Neither side won. The exchange left a working settlement: SA has a part in the head that Endsley's tools can measure, and a part spread across people and artefacts that only shows up in how the system works together. Stanton's experiment also echoes Smith and Hancock and Flach: what counts as good SA depends on where you look and what standard you judge it by.
+`
+      ],
       sources: [
         {
-          citation:
-            'Hutchins, Edwin. Cognition in the Wild. MIT Press, 1995.',
-          annotation: '',
+          citation: "Stanton NA, Stewart R, Harris D, et al. Distributed situation awareness in dynamic systems: theoretical development and application of an ergonomics methodology. Ergonomics. 2006;49(12-13):1288-1311. doi:10.1080/00140130600612762",
+          annotation: "moves SA out of individual heads into the system (distributed SA)",
         },
         {
-          citation:
-            'Stanton NA, Stewart R, Harris D, Houghton RJ, Baber C, McMaster R, Salmon P, Hoyle G, Walker G, Young MS, Linsell M, Dymott R, Green D. Distributed situation awareness in dynamic systems: theoretical development and application of an ergonomics methodology. Ergonomics. 2006 Oct 10-22;49(12-13):1288-311. doi: 10.1080/00140130600612762. PMID: 17008257.',
-          annotation: '',
+          citation: "Stanton, N. A., Salmon, P. M., & Walker, G. H. (2015). Let the Reader Decide: A Paradigm Shift for Situation Awareness in Sociotechnical Systems: A Paradigm Shift for Situation Awareness in Sociotechnical Systems. Journal of Cognitive Engineering and Decision Making, 9(1), 44-50. https://doi.org/10.1177/1555343414552297",
+          annotation: "claims a new paradigm and rejects the linear reading of Endsley's model, its SAGAT study found that 'artefacts in the system hold the information.'",
         },
         {
-          citation:
-            'Drury, J. , Scholtz, J. and Yanco, H. (2003), Awareness in Human-Robot Interactions, System, Man, and Cybernetics Conference 2003, Washington, DC, USA, [online], https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=50784',
-          annotation: '',
+          citation: "Endsley, M. R. (2015). Situation Awareness Misconceptions and Misunderstandings. Journal of Cognitive Engineering and Decision Making, 9(1), 4-32. https://doi.org/10.1177/1555343415572631",
+          annotation: "",
         },
         {
-          citation:
-            'Endsley, M. R. (2015). Situation Awareness Misconceptions and Misunderstandings. Journal of Cognitive Engineering and Decision Making, 9(1), 4-32. 10.1177/1555343415572631',
-          annotation: '',
+          citation: "J. L. Drury, J. Scholtz and H. A. Yanco, Awareness in human-robot interactions, SMC'03 Conference Proceedings. 2003 IEEE International Conference on Systems, Man and Cybernetics. Conference Theme - System Security and Assurance (Cat. No.03CH37483), Washington, DC, USA, 2003, pp. 912-918 vol.1, doi: 10.1109/ICSMC.2003.1243931.",
+          annotation: "bridges to robots. splits awareness into non-symmetrical human-robot types",
         },
       ],
     },
     {
       slug: 'new-thesis',
       title: 'New Thesis',
-      paragraphs: [`Learned robots make the question harder. Models like RT-2 (Brohan et al. 2023) go straight from pixels to actions, with no perceive, comprehend, project steps you can inspect. So awareness gets redesigned as something robots show and share. Ren et al. (2023) build robots that "know when they don't know, and ask for help when needed." Chen et al. (2018) argue that "in the human–agent team, SA is bidirectional," and Dragan et al. (2013) say robot motion "must be legible, or intent-expressive." Suchman (2007) carries her critique of plans into robots, a reminder that this awareness is still situated. Finally, Laine et al. (2024) use "situational awareness" for "a model's knowledge of itself and its circumstances, which starts the cycle again with a new kind of agent."`],
+      paragraphs: [
+        `That settlement matters once robots become agents in the system rather than displays. If awareness is shared across a team, the robot's share has to be readable by the humans in it, and since awareness can't be inspected level by level, the robot has to show it through how it moves and when it asks for help. 
+Robotics has started building for this. Dragan, Lee and Srinivasa (2013) show that a robot can move legibly, so people guess its goal early and can comprehend and anticipate its intent. Chen and colleagues (2018) map Endsley's three levels onto what an autonomous agent should reveal: its current state, its reasoning, and its projections, including how uncertain it is. Ren and colleagues (2023) give a language-model planner statistically calibrated uncertainty, so it asks a human for help when it doesn't know.
+
+Learned robots make this harder. Their control policies are learned from data rather than programmed by hand: RT-2 (Brohan et al., 2023), for example, is trained on web and robot data together and turns camera images and language instructions straight into actions. Its "comprehension" comes from web-scale training, not hand-built rules, and in that respect it resembles a human operator. Its internals aren't readable by default, much as an EEG doesn't show what a pilot understands. So for humans and learned machines alike, SA has mostly been inferred from behavior.
+
+The cycle has now started again. Laine and colleagues (2024) use situational awareness for "a model's knowledge of itself and its circumstances," and they measure it through behavioral tests, much as SAGAT measures SA through operators' answers.
+
+But machines differ from humans in one way: they can be opened. Li and colleagues (2023) edited a game model's internal picture of the board, and its predicted legal moves changed to match. My new thesis is that SA has a part in the head and a part in the system, and both have mostly been inferred from what agents do and say. 
+For learned machines, interpretability adds a second route: we can begin to test awareness by intervening on it, not just asking about it.`
+      ],
       sources: [
         {
-          citation:
-            'Suchman, Lucy. (2007). Human-Machine Reconfigurations: Plans and Situated Actions.',
-          href: 'https://seeingcollaborations.wordpress.com/wp-content/uploads/2014/08/suchman_humanmachinereconfigurations.pdf',
-          annotation: '',
+          citation: "Dragan, Anca D., Kenton C. T. Lee and Siddhartha S. Srinivasa. “Legibility and predictability of robot motion.” 2013 8th ACM/IEEE International Conference on Human-Robot Interaction (HRI) (2013): 301-308.",
+          annotation: "",
         },
         {
-          citation:
-            'Brohan et al. RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control',
-          annotation: '',
+          citation: "Ren, A.Z., et al. (2023). Robots That Ask For Help: Uncertainty Alignment for Large Language Model Planners. Proceedings of The 7th Conference on Robot Learning, in Proceedings of Machine Learning Research 229:661-682 Available from https://proceedings.mlr.press/v229/ren23a.html.",
+          annotation: "",
         },
         {
-          citation:
-            'Ren et al. 2023, "Robots That Ask For Help" (CoRL)',
-          annotation: '',
+          citation: "Brohan, A., et al. (2023). RT-2: Vision-language-action models transfer web knowledge to robotic control. In Proceedings of the 7th Conference on Robot Learning (PMLR 229). https://doi.org/10.48550/arXiv.2307.15818",
+          annotation: "",
         },
         {
-          citation:
-            'Endsley 2023, "Supporting human-AI teams: Transparency, explainability, and situation awareness,"',
-          annotation: '',
+          citation: "Li, K., Hopkins, A. K., Bau, D., Viégas, F., Pfister, H., & Wattenberg, M. (2023). Emergent world representations: Exploring a sequence model trained on a synthetic task. In International Conference on Learning Representations. https://doi.org/10.48550/arXiv.2210.13382",
+          annotation: "",
         },
         {
-          citation:
-            'Laine et al. 2024, "Me, Myself, and AI" (NeurIPS)',
-          annotation: '',
+          citation: "Laine, R., et al. (2024). Me, myself, and AI: The Situational Awareness Dataset (SAD) for LLMs. In Advances in Neural Information Processing Systems 37 (Datasets and Benchmarks Track). https://doi.org/10.48550/arXiv.2407.04694",
+          annotation: "",
         },
       ],
     },
